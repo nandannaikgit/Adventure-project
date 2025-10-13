@@ -40,6 +40,7 @@ a{
     list-style: none;
     display: flex;
     gap: 20px;
+
 }
 .hero{
     height: 450px;
@@ -47,6 +48,7 @@ a{
     color: #ffffff;
     text-align: center;
     padding-top: 100px;
+    background-size: cover;
 }
 .hero-title{
     font-size: 65px;
